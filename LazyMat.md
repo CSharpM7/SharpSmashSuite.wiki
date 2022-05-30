@@ -1,13 +1,3 @@
-# LazyMAT
-
-This excel sheet is geared towards model importers, mostly tailored towards stage modders but might be able to be useful for character modders too.
-
-## Quick Overview
-
-This program converts a large batch of nutexb texture files into a numatb material file to use with models. You can also create a list of prefabricated shaders to use, so if you find yourself reusing similar shaders throughout your mod, you might want to place it in the Shaders folder.  
-Note that this will not set up a numdlb file, so you will still have to find a way to assign materials to each mesh through StudioSB or Blender.  
-This program hasn't been thoroughly tested, but I figured someone could be able to make use of it and not have to spend several minutes of their life creating a matlab xml file from scratch!
-
 ## Prerequisites
 
 You'll need to have your nutexb files created beforehand, you might want to look at jam's img2nutexb to batch convert images.  
