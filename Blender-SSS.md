@@ -20,3 +20,6 @@ The planned method of separating objects, but was never finished due to bpy bein
 
 ### (Deprecated) Swap Materials
 Swaps materials to their Smash Ultimate Tools counterpart. Only useful if you have used the Ultimate Tools to import a material, though it does let you skip the Matlab step if you get it to work.
+
+# Suggested Workflow
+After importing a mesh and assigning the proper materials, you first will want to separate everything by material. Some meshes contain multiple materials, but with StudioSB a mesh can only be assigned one material. Afterward, you can join like objects if you want to cut down on the number of meshes. This technically won't save too much space, but it helps for organization. Next, you'll want to rename each mesh to their material, if you used Join Like Objects, this step might not be necessary. Lastly, use List Materials to create a text file to use with LazyMat and img2nutexbGUI
