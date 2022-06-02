@@ -8,4 +8,4 @@ LazyNumdlb peaks into a numdlb file, and sets the material file to the mesh's na
 
 ### Wiki
 
-While LazyNumdlb, LazyConfig and img2nutexb are relatively straightforward (you can check the readmes in each program's file for more details), LazyMat and Blender are not do much! I've added documentation here to help familiarize you with each program.
+While LazyNumdlb, LazyConfig and img2nutexb are relatively straightforward (you can check the readmes in each program's file for more details), LazyMat, NumatbGUI and Blender are not so much! I've added documentation here to help familiarize you with each program.
